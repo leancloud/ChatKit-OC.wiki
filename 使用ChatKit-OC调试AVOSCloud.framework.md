@@ -4,7 +4,9 @@
 
 需要4步：
 
- 1. 【删除库（ChatKit） 对 CocoaPods 的依赖】将库（ChatKit） 的 Podfile 中依赖的第三方库，以源文件的形式拖拽的 Demo 的Project中（ChatKit.project） 中，将.h文件设为 public，删除下面两个 section。
+ 1. 【删除库（ChatKit） 对 CocoaPods 的依赖】
+
+  将库（ChatKit） 的 Podfile 中依赖的第三方库，以源文件的形式拖拽的 Demo 的Project中（ChatKit.project） 中，将.h文件设为 public，删除下面两个 section。
    1. target-->build Phases-->Check Pods Manifest.lock 
    2. target-->build Phases-->Copy Pods Resources
    
